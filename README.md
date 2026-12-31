@@ -48,6 +48,9 @@ Savings Variance
 Budget vs Actual Income Column Chart
 Actual Expenses Breakdown Pie Chart
 
+## Dashboard Interaction
+- <a href=https://github.com/barnwalanjali3906-source/Budget-vs-Actuals-Dashboard/blob/main/Variance%20Analysis%20Report.xlsx">View Dashbard</a>
+  
 ## Excel Skills Applied
 INDEX and MATCH for dynamic budget retrieval.
 SUMIFS for category-wise transaction aggregation.
